@@ -2,7 +2,7 @@
 
 I am Michela!
 
-As Researcher, Data Analyst and Agentic AI Developer, I am currently collaborating with AI professionals across the [Ready Tensor](https://www.readytensor.ai/) and 
+As Researcher, Data Analyst and Agentic AI Developer, I am currently collaborating with AI professionals across 
 the [DeepLearning.AI](https://www.deeplearning.ai/courses/) digital platforms to design, manage, and deploy AI agent applications using Python. 
 My work focuses on driving innovation while promoting responsible and ethical AI development.
 
@@ -12,8 +12,7 @@ Here, you can find an overview of the open-source projects I have developed so f
 
 In addition to my open-source projects, you can explore my AI and Machine Learning research publications, originally published on **Ready Tensor plarform** (and now preserved on GitHub). Following the announced discontinuation of the Ready Tensor platform, these publications are being preserved on GitHub in their original PDF format, with links to their associated source-code repositories and original publication references.
 
-Explore my Research Publications →
-Explore my Research Publications: [AI & Machine Learning Research Publications]
+Explore my Research Publications: [AI & Machine Learning Research Publications](https://github.com/micag2025/ai-ml-research-publications.git)
 
 
 I look forward to collaborating with AI professionals on real-world projects that leverage Python and AI technologies.  
