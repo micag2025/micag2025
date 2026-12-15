@@ -8,11 +8,11 @@ My work focuses on driving innovation while promoting responsible and ethical AI
 
 Here, you can find an overview of the open-source projects I have developed so far.  
 
-**Research Publications**
+**AI and Machine Learning Research Publications**
 
 In addition to my open-source projects, you can explore my AI and Machine Learning research publications, originally published on **Ready Tensor platform** (and now preserved on GitHub). Following the announced discontinuation of the Ready Tensor platform, these publications are being preserved on GitHub in their original PDF format, with links to their associated source-code repositories and original publication references.
 
-Explore my Research Publications: [AI & Machine Learning Research Publications](https://github.com/micag2025/ai-ml-research-publications.git)
+Explore my [AI & Machine Learning Research Publications](https://github.com/micag2025/ai-ml-research-publications.git)
 
 
 I look forward to collaborating with AI professionals on real-world projects that leverage Python and AI technologies.  
