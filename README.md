@@ -10,7 +10,7 @@ Here, you can find an overview of the open-source projects I have developed so f
 
 **Research Publications**
 
-In addition to my open-source projects, you can explore my AI and Machine Learning research publications, originally published on **Ready Tensor plarform** (and now preserved on GitHub). Following the announced discontinuation of the Ready Tensor platform, these publications are being preserved on GitHub in their original PDF format, with links to their associated source-code repositories and original publication references.
+In addition to my open-source projects, you can explore my AI and Machine Learning research publications, originally published on **Ready Tensor platform** (and now preserved on GitHub). Following the announced discontinuation of the Ready Tensor platform, these publications are being preserved on GitHub in their original PDF format, with links to their associated source-code repositories and original publication references.
 
 Explore my Research Publications: [AI & Machine Learning Research Publications](https://github.com/micag2025/ai-ml-research-publications.git)
 
